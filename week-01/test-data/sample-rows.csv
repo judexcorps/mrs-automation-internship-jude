@@ -1,0 +1,6 @@
+Timestamp,Full Name,Email,City,Why do you want to join,Status
+11/30/2026 9:10:11,Ali Khan,ali.gmail,Lahore,bad email (no @),Invalid email
+11/30/2026 9:12:45,sara khan,sara@example.com,Karachi,lowercase name,Confirmed
+11/30/2026 9:15:30,Ahmed Musa,Ahmed@Example.com,Benin City,uppercase email,Confirmed
+11/30/2026 9:18:05,  Fatima Bello, fatima@example.com ,Abuja,extra spaces,Confirmed
+11/30/2026 9:20:40,John Doe,john@gmail,Lagos,bad email (no dot),Invalid email
