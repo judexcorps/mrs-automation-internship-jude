@@ -1,0 +1,68 @@
+[
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "feed",
+    "date": "2026-12-15T18:00:53.000Z"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "feed",
+    "date": "2026-12-15T15:47:52.000Z"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "feed",
+    "date": "2026-12-15T15:13:08.000Z"
+  },
+  {
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "link": "https://arxiv.org/abs/2612.19048",
+    "source": "feed",
+    "date": "2026-12-15T05:00:00.000Z"
+  },
+  {
+    "title": "The Last Mile of Model Safety: Targeted Model Repair",
+    "link": "https://arxiv.org/abs/2612.19057",
+    "source": "feed",
+    "date": "2026-12-15T05:00:00.000Z"
+  },
+  {
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+    "link": "https://arxiv.org/abs/2612.19067",
+    "source": "feed",
+    "date": "2026-12-15T05:00:00.000Z"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source": "feed",
+    "date": "2026-12-15T08:24:23.000Z"
+  },
+  {
+    "title": "We might be easier to clone than we think",
+    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "source": "feed",
+    "date": "2026-12-14T18:07:49.000Z"
+  },
+  {
+    "title": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "source": "Hacker News",
+    "date": "2026-12-16T02:14:10.000Z"
+  },
+  {
+    "title": "AI is getting smarter – and better at hiding what it's up to",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "source": "Hacker News",
+    "date": "2026-12-15T19:17:18.000Z"
+  },
+  {
+    "title": "The Deterioration of Mathematics by Artificial Intelligence",
+    "link": "https://arxiv.org/abs/2612.20301",
+    "source": "Hacker News",
+    "date": "2026-12-15T14:03:02.000Z"
+  }
+]
