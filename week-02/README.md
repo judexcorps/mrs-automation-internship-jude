@@ -1,6 +1,6 @@
 # Week 2: AI Daily News Digest (n8n + Gemini)
 
-MRS AI & Workflow Automation Internship, Task 02. Built by Jude ([YOUR NAME]).
+MRS AI & Workflow Automation Internship, Task 02. Built by Jude.
 
 **Demo video:** [PASTE VIDEO LINK] | **LinkedIn post:** [PASTE POST LINK]
 
