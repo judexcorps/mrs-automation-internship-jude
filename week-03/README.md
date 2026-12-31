@@ -1,12 +1,13 @@
+[README.md](https://github.com/user-attachments/files/37062989/README.md)
 # Week 3: WhatsApp FAQ Assistant (n8n)
 
 ## 1. Explanation (what and why)
-- Problem: A small business answers the same WhatsApp questions by hand. Replies are slow, and messages get missed when the owner is busy. [TODO: adjust to your own framing if you have a specific user in mind]
+- Problem: A training academy (the demo business here is "Zentari Demo Academy") answers the same WhatsApp questions about fees, classes and payment by hand. Replies are slow, and messages get missed when staff are busy.
 - Solution:
   - Trigger: a Schedule node polls the Green API WhatsApp gateway every 30 seconds.
   - Steps: keep only new text messages from the allowed chat, skip duplicates using a Processed sheet, look up the answer in an FAQ sheet with Gemini, then reply.
   - Result: FAQ questions get an answer on WhatsApp. Other questions get a holding reply, are logged in an Unanswered sheet, and trigger an email alert. Every handled notification is deleted from the queue.
-- Diagram: ![flow](screenshots/flow.png) [TODO: export the diagram to `week-03/screenshots/flow.png` or remove this line]
+- Diagram: ![flow](screenshots/flow.png)
 
 ## 2. Implementation (how I built it)
 - Platform and accounts used: n8n (self-hosted, Node.js), Green API (WhatsApp developer gateway, Developer plan), Google Sheets, Gmail, Google Gemini API.
@@ -43,18 +44,21 @@
 ## 3. Documentation (how someone else can run and test it)
 - Import: n8n Workflow menu > Import from File > `workflow/T03_WhatsApp_Assistant_clean.json`; then choose your own credentials (Google Sheets OAuth2, Gmail OAuth2, Gemini Header Auth named `x-goog-api-key`).
 - Setup: replace every `PASTE_HERE` in the Config node. Green API: turn on incoming message notifications and leave the webhook URL empty.
-- Test data: see `test-data/`
+- Test data: `test-data/sample-faq.csv` (import into the `FAQ` tab).
 - Test results:
 
 | Test | Expected | Actual | Pass |
 |---|---|---|---|
-| FAQ question from allowed chat | Answer sent on WhatsApp, row in Processed, notification deleted | [TODO] | [TODO] |
-| Question not in FAQ | Holding reply sent, row in Unanswered, email received, notification deleted | [TODO] | [TODO] |
-| Image or non-text message | No reply, notification deleted, no Processed row | [TODO] | [TODO] |
-| Message from another number | No reply, notification deleted | [TODO] | [TODO] |
-| Empty poll | No action, next poll also empty | [TODO] | [TODO] |
+| FAQ question from allowed chat | Answer sent on WhatsApp, row in Processed, notification deleted | Correct fee and laptop answers received ([run](screenshots/02-answered-run.png), [chat](screenshots/04-whatsapp-chat.png), [Processed](screenshots/07-processed-sheet.png)) | Yes |
+| Question not in FAQ | Holding reply sent, row in Unanswered, email received, notification deleted | "What is the weather today?" was logged as NOT_FOUND and emailed ([run](screenshots/03-unanswered-run.png), [sheet](screenshots/05-unanswered-sheet.png), [email](screenshots/06-email-alert.png)) | Yes |
+| Image or non-text message | No reply, notification deleted, no Processed row | Not recorded | - |
+| Message from another number | No reply, notification deleted | Not recorded | - |
+| Empty poll | No action, next poll also empty | Not recorded | - |
 
-- Errors I faced and how I fixed them: [TODO: add the errors you actually hit, with message, cause and fix. Example: "400 on receiveNotification. Cause: a webhook URL was set in the Green API console. Fix: clear the webhook URL and wait about 1 minute."]
+- Issues observed during testing:
+  - `Receive Notification` failed with "The connection timed out" ([screenshot](screenshots/09-timeout-error.png)). The cause was not confirmed.
+  - "Do I need a laptop?" is in the FAQ, but some attempts got the holding reply before a later attempt was answered correctly ([chat](screenshots/04-whatsapp-chat.png)). The cause was not recorded.
+  - Sheet timestamps show a -05:00 offset, not Nigerian time (+01:00). The workflow timezone needs to be set to Africa/Lagos.
 - Limits and next improvements:
   - Green API Developer plan: 3 chats, 1 instance, limits reset on the 1st of each month. Over the limit returns error 466.
   - Notifications are kept for only 24 hours, so downtime longer than that loses messages.
@@ -63,6 +67,6 @@
   - Possible improvements: send replies only when the customer is verified, add retries to the Processed write, move the FAQ into a database, and track unanswered questions in a dashboard.
 
 ## 4. Links
-- LinkedIn post: [TODO]
-- Demo video: [TODO]
-- Submitted on the portal: yes
+- LinkedIn post: to be added
+- Demo video: to be added
+- Submitted on the portal: not yet
