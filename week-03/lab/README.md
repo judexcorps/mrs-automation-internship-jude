@@ -135,5 +135,5 @@ Student: Do you provide laptops?
 
 **Links**
 - Repo: https://github.com/[your-username]/mrs-automation-internship-[your-name]/tree/main/week-03/lab
-- LinkedIn post: [link]
+- LinkedIn post: https://lnkd.in/p/dcy5FUcK
 - Screenshots: see the `screenshots/` folder in `week-03/lab`
